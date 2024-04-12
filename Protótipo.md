@@ -1,6 +1,23 @@
-Widgets 
+## Imagens do Protótipo do aplicativo
 
-App bar
+### Tela inicial do aplicativo
+
+![Essa é a tela de inicio do aplicativo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/inicio.png) 
+<br>
+Essa vai ser a tela inicial do aplicativo onde terá dois botão que guia para novas telas.
+<br>
+
+### Tela sobre a Gameplay
+![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
+
+### Tela sobre a historia do jogo
+![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
+
+## Widgets 
+
+Esse são alguns dos widgets que irão ser usados para a criação do projeto.
+
+### App bar
 
 Esse widget é usado como uma aba de consulta para transitar pelo app e nele é possível adicionar outras widget o deixando mais dinâmico.
 
@@ -18,14 +35,14 @@ Exemplo
 ```
   
 
-Text
+### Text
 O widget Text permite digitar qualquer caractere para fazer seu app. O texto pode quebrar em várias linhas ou ser exibida na mesma linha, dependendo das restrições de layout.
 
 Exemplo 
-
+```ruby
 Container(
 	width: 100,
 	decoration: BoxDecoration(border: Border,all()),
 	child: Text(overflow: TextOverflow.ellipsis, ‘Hello $_name, how are you?’))
-
-Image
+```
+### Image
