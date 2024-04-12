@@ -1,0 +1,2 @@
+## Sobre
+Breakout é um jogo de arcade desenvolvido pela Atari, lançado em 13 de maio de 1976. Foi criado por Nolan Bushnell, Steve Bristow e Steve Wozniak. Após o sucesso do jogo Pong, lançado em 1972, foi desenvolvido o Breakout que cativava seu público com sua jogabilidade e design simples onde o jogador controla a barreira e deve rebater a bolinha jogada na tela, evitando que ela caia e destruindo os blocos no topo para pontuar.
