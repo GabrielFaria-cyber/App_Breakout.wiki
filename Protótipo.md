@@ -46,3 +46,12 @@ Container(
 	child: Text(overflow: TextOverflow.ellipsis, ‘Hello $_name, how are you?’))
 ```
 ### Image
+
+Esse é o widget para colocar uma imagem.
+ Ela suporta os seguintes formatos: JPG, PNG, GIF, GIF animado, WebP, WebP animado, BMP e WBMP.
+Exemplo: 
+```ruby
+const Image(
+  image: NetworkImage('https://flutter.github.io/assets-for-api-docs/assets/widgets/owl.jpg'),
+)
+```
