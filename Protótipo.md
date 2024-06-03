@@ -19,7 +19,7 @@ Class GameApp: Esta classe é uma subclasse de StatelessWidget e é responsável
 
 Class GameHomeScreen: Esta classe também é uma subclasse de StatelessWidget e representa a tela inicial do aplicativo. No método build(), um Scaffold é retornado, que define a estrutura básica da tela, incluindo um AppBar e o corpo da tela.
 
-# Widgets usados
+### Widgets usados
 
 AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
 
