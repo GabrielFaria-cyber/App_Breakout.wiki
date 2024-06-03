@@ -11,7 +11,7 @@ Essa vai ser a tela inicial do aplicativo onde terá dois botão que guia para n
 
 ## Detalhamento do código
 
-Importações: O código começa importando as bibliotecas necessárias para o Flutter, bem como duas páginas personalizadas (sobre_page.dart e tutorial_page.dart).
+Import: O código começa importando as bibliotecas necessárias para o Flutter, bem como duas páginas personalizadas (sobre_page.dart e tutorial_page.dart).
 
 Função main(): A função main() é o ponto de entrada do aplicativo. Nela, runApp() é chamada com um objeto GameApp(), que é a classe principal do aplicativo.
 
