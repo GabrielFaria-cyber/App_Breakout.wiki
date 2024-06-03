@@ -5,11 +5,27 @@
 ![Essa é a tela de inicio do aplicativo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/inicio.png) 
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/d88c44cc-cc9b-4460-92d3-7b1f47bfb46b)
 
-
 Essa vai ser a tela inicial do aplicativo onde terá dois botão que guia para novas telas. Uma imagem feita por nós foi adicionada para "simular" o jogo e logo abaixo dela colocamos dois botões para a navegação dentro do app.
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/2d8358ad-4a9c-4b86-95c4-8f28197b562e)
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/8bb609cd-ae4b-4bc6-b447-80ef270c152f)
 
+Importações: O código começa importando as bibliotecas necessárias para o Flutter, bem como duas páginas personalizadas (sobre_page.dart e tutorial_page.dart).
+
+Função main(): A função main() é o ponto de entrada do aplicativo. Nela, runApp() é chamada com um objeto GameApp(), que é a classe principal do aplicativo.
+
+Classe GameApp: Esta classe é uma subclasse de StatelessWidget e é responsável por configurar o tema do aplicativo e definir a tela inicial. No método build(), um MaterialApp é retornado com um tema personalizado (themeData) e a tela inicial definida como GameHomeScreen().
+
+Classe GameHomeScreen: Esta classe também é uma subclasse de StatelessWidget e representa a tela inicial do aplicativo. No método build(), um Scaffold é retornado, que define a estrutura básica da tela, incluindo um AppBar e o corpo da tela.
+
+AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
+
+Corpo: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
+
+Imagem: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
+
+Botões: Dois botões são exibidos, "Tutorial" e "Sobre o Jogo", cada um dentro de um ElevatedButton e OutlinedButton, respectivamente. Ambos os botões têm estilo personalizado, incluindo cor, tamanho, peso da fonte e ação de navegação quando pressionados. Quando um botão é pressionado, uma nova página é aberta usando Navigator.push() com base na página correspondente importada no início do código.
+
+Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
 
 ### Tela sobre a Gameplay
 ![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
