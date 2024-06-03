@@ -8,6 +8,7 @@ Essa vai ser a tela inicial do aplicativo onde terá dois botão que guia para n
 <br>
 
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/2d8358ad-4a9c-4b86-95c4-8f28197b562e)
+![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/4153911e-2c0e-4a6d-b8f4-c88c9e2b9152)
 
 
 ### Tela sobre a Gameplay
