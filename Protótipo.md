@@ -23,7 +23,7 @@ Class GameHomeScreen: Esta classe também é uma subclasse de StatelessWidget e 
 
 AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
 
-: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
+Body: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
 
 Image: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
 
