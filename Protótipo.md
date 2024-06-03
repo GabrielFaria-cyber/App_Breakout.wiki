@@ -3,7 +3,6 @@
 ### Tela inicial do aplicativo
 
 ![Essa é a tela de inicio do aplicativo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/inicio.png) 
-![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/9cfc3894-7ead-49d4-bcc6-7331e8e7ac27)
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/d88c44cc-cc9b-4460-92d3-7b1f47bfb46b)
 
 
