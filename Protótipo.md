@@ -8,7 +8,7 @@
 <br>
 Essa vai ser a tela inicial do aplicativo onde terá dois botão que guia para novas telas. Adicionamos uma imagem feita por nós para "simular" o jogo e logo abaixo dela colocamos dois botões para a navegação dentro do app.
 <br>
-
+<br>
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/2d8358ad-4a9c-4b86-95c4-8f28197b562e)
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/4153911e-2c0e-4a6d-b8f4-c88c9e2b9152)
 
