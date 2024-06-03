@@ -4,14 +4,11 @@
 
 ![Essa é a tela de inicio do aplicativo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/inicio.png) 
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/9cfc3894-7ead-49d4-bcc6-7331e8e7ac27)
+![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/d88c44cc-cc9b-4460-92d3-7b1f47bfb46b)
 
 
 Essa vai ser a tela inicial do aplicativo onde terá dois botão que guia para novas telas. Adicionamos uma imagem feita por nós para "simular" o jogo e logo abaixo dela colocamos dois botões para a navegação dentro do app.
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/2d8358ad-4a9c-4b86-95c4-8f28197b562e)
-![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/300d3a5a-8750-4e66-951f-228b487852bd)
-
-
-
 
 
 ### Tela sobre a Gameplay
