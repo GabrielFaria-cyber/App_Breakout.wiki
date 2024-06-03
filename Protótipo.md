@@ -7,6 +7,9 @@
 Essa vai ser a tela inicial do aplicativo onde terá dois botão que guia para novas telas.
 <br>
 
+![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/2d8358ad-4a9c-4b86-95c4-8f28197b562e)
+
+
 ### Tela sobre a Gameplay
 ![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
 
