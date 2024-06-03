@@ -15,15 +15,17 @@ Import: O código começa importando as bibliotecas necessárias para o Flutter,
 
 Função main(): A função main() é o ponto de entrada do aplicativo. Nela, runApp() é chamada com um objeto GameApp(), que é a classe principal do aplicativo.
 
-Classe GameApp: Esta classe é uma subclasse de StatelessWidget e é responsável por configurar o tema do aplicativo e definir a tela inicial. No método build(), um MaterialApp é retornado com um tema personalizado (themeData) e a tela inicial definida como GameHomeScreen().
+Class GameApp: Esta classe é uma subclasse de StatelessWidget e é responsável por configurar o tema do aplicativo e definir a tela inicial. No método build(), um MaterialApp é retornado com um tema personalizado (themeData) e a tela inicial definida como GameHomeScreen().
 
-Classe GameHomeScreen: Esta classe também é uma subclasse de StatelessWidget e representa a tela inicial do aplicativo. No método build(), um Scaffold é retornado, que define a estrutura básica da tela, incluindo um AppBar e o corpo da tela.
+Class GameHomeScreen: Esta classe também é uma subclasse de StatelessWidget e representa a tela inicial do aplicativo. No método build(), um Scaffold é retornado, que define a estrutura básica da tela, incluindo um AppBar e o corpo da tela.
+
+# Widgets usados
 
 AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
 
-Corpo: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
+: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
 
-Imagem: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
+Image: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
 
 Botões: Dois botões são exibidos, "Tutorial" e "Sobre o Jogo", cada um dentro de um ElevatedButton e OutlinedButton, respectivamente. Ambos os botões têm estilo personalizado, incluindo cor, tamanho, peso da fonte e ação de navegação quando pressionados. Quando um botão é pressionado, uma nova página é aberta usando Navigator.push() com base na página correspondente importada no início do código.
 
