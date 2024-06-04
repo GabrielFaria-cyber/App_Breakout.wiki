@@ -61,6 +61,32 @@ Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical ent
 ### Tela sobre a historia do jogo
 ![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
 
+### Descrição 
+
+Título da Página: "Tutorial", exibido na AppBar com estilo definido.
+
+Imagem: Carregada de uma URL específica e exibida no centro da página.
+
+Texto: Contém informações históricas sobre o jogo "Breakout".
+
+### Widgets do código
+
+StatelessWidget: Base para a classe Sobre_Page, indicando que a página não mantém estado interno.
+
+Scaffold: Fornece a estrutura básica para a página, incluindo a AppBar e o body.
+
+AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
+
+Body: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
+
+Image: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
+
+Column: Organiza os widgets verticalmente.
+
+Padding: Adiciona espaçamento.
+
+Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
+
 ## Widgets 
 
 Esse são alguns dos widgets que irão ser usados para a criação do projeto.
