@@ -75,7 +75,7 @@ Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical ent
 ![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/88be44a5-a435-402a-adae-e2420095d1ed)
 
-### Descrição da Tela Inicial 
+### Descrição da Tela "Sobre o Jogo" 
 
 Essa tela possui as mesmas propriedades da anterior mudando o conteúdo do "Tutorial" para a história sobre o jogo. Dizendo um pouco de como foi sua criação, seus desenvolvedores, ano de publicação e também o jogo que serviu de inspiração.
 
@@ -106,6 +106,12 @@ Column: Organiza os widgets verticalmente.
 Padding: Adiciona espaçamento.
 
 Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
+
+
+## Vídeo de funcionamento do app
+
+https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/484738d9-cc58-4622-9f42-53a8427fdf25
+
 
 ## Widgets 
 
