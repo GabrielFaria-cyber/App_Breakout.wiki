@@ -37,12 +37,14 @@ Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical ent
 ### Tela sobre a Gameplay
 ![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/1226db23-be7b-41f1-bf87-334f218a9ffb)
+
+### Descrição da Tela Inicial
 <br>
 Na tela da Gameplay/Tutorial terá uma explicação sobre como funciona as mecanicas do Breakout, para ajudar aqueles que querem saber mais como se joga antes de se divertir. Essa tela foi produzida com uma imagem (a bolinha com os tijolos) feita por nós no paint e adicionamos um texto explicativo. 
 <br>
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/a1a0fe07-7dba-4690-95e3-c2ac0e374163)
 
-### Descrição da tela Tutoria 
+### Detalhes da tela Tutorial
 
 Título da Página: "Tutorial", exibido na AppBar com estilo definido.
 
@@ -69,9 +71,17 @@ Padding: Adiciona espaçamento.
 Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
 
 ### Tela sobre a historia do jogo
-![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
 
-### Descrição da tela Sobre o jogo 
+![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
+![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/88be44a5-a435-402a-adae-e2420095d1ed)
+
+### Descrição da Tela Inicial 
+
+Essa tela possui as mesmas propriedades da anterior mudando o conteúdo do "Tutorial" para a história sobre o jogo. Dizendo um pouco de como foi sua criação, seus desenvolvedores, ano de publicação e também o jogo que serviu de inspiração.
+
+![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/af8572b0-78cb-457d-ae77-f6696a067e2f)
+
+### Detalhes da tela Sobre o jogo 
 
 Título da Página: "Sobre o jogo", exibido na AppBar com estilo definido.
 
