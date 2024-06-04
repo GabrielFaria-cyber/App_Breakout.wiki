@@ -36,9 +36,19 @@ Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical ent
 
 ### Tela sobre a Gameplay
 ![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
-
+![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/1226db23-be7b-41f1-bf87-334f218a9ffb)
+<br>
 Na tela da Gameplay/Tutorial terá uma explicação sobre como funciona as mecanicas do Breakout, para ajudar aqueles que querem saber mais como se joga antes de se divertir. Essa tela foi produzida com uma imagem (a bolinha com os tijolos) feita por nós no paint e adicionamos um texto explicativo. 
+<br>
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/a1a0fe07-7dba-4690-95e3-c2ac0e374163)
+
+### Descrição da tela Tutoria 
+
+Título da Página: "Tutorial", exibido na AppBar com estilo definido.
+
+Imagem: Carregada de uma URL específica e exibida no centro da página.
+
+Texto: Contém informações de como funciona as mecânicas do jogo "Breakout".
 
 ### Widgets do código
 
@@ -61,9 +71,9 @@ Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical ent
 ### Tela sobre a historia do jogo
 ![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
 
-### Descrição 
+### Descrição da tela Sobre o jogo 
 
-Título da Página: "Tutorial", exibido na AppBar com estilo definido.
+Título da Página: "Sobre o jogo", exibido na AppBar com estilo definido.
 
 Imagem: Carregada de uma URL específica e exibida no centro da página.
 
