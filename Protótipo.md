@@ -1,11 +1,11 @@
 ## Imagens do Protótipo do aplicativo
 
-### Tela inicial do aplicativo
+#### Tela inicial do aplicativo
 
 ![Essa é a tela de inicio do aplicativo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/inicio.png) 
 ![image](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/d88c44cc-cc9b-4460-92d3-7b1f47bfb46b)
 
-### Descrição da Tela Inicial
+#### Descrição da Tela Inicial
 
 Essa vai ser a tela inicial do aplicativo onde terá dois botões que vão servir como um guia para novas telas. Uma imagem feita por nós foi adicionada para "simular" o jogo e logo abaixo dela colocamos dois botões para a navegação dentro do app.
 
@@ -34,11 +34,11 @@ Botões: Dois botões são exibidos, "Tutorial" e "Sobre o Jogo", cada um dentro
 
 Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
 
-### Tela Tutorial/Gameplay
+#### Tela Tutorial/Gameplay
 ![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/1226db23-be7b-41f1-bf87-334f218a9ffb)
 
-### Descrição da Tela Tutorial/Gameplay
+#### Descrição da Tela Tutorial/Gameplay
 
 Na tela da Gameplay/Tutorial terá uma explicação sobre como funciona as mecanicas do Breakout, para ajudar aqueles que querem saber mais como se joga antes de se divertir. Essa tela foi produzida com uma imagem (a bolinha com os tijolos) feita por nós no paint e adicionamos um texto explicativo. 
 
@@ -70,12 +70,12 @@ Padding: Adiciona espaçamento.
 
 Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
 
-### Tela sobre a historia do jogo
+#### Tela sobre a historia do jogo
 
 ![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/88be44a5-a435-402a-adae-e2420095d1ed)
 
-### Descrição da Tela "Sobre o Jogo" 
+#### Descrição da Tela "Sobre o Jogo" 
 
 Essa tela possui as mesmas propriedades da anterior mudando o conteúdo do "Tutorial" para a história sobre o jogo. Dizendo um pouco de como foi sua criação, seus desenvolvedores, ano de publicação e também o jogo que serviu de inspiração.
 
