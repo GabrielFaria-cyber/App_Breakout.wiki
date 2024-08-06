@@ -1,4 +1,7 @@
 ## Imagens do Protótipo do aplicativo
+ https://www.terra.com.br/gameon/breakout-conheca-o-jogo-criado-por-steve-jobs-e-wozniak,6c5338caa7bb1ed986df461011489d56ie1s8obp.html
+
+https://www.terra.com.br/gameon/breakout-conheca-o-jogo-criado-por-steve-jobs-e-wozniak,6c5338caa7bb1ed986df461011489d56ie1s8obp.html
 
 ## Tela inicial do aplicativo
 
