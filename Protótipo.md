@@ -13,42 +13,14 @@ Essa vai ser a tela inicial do aplicativo onde terá dois botões que vão servi
 ## Tela Tutorial
 ![image](https://github.com/user-attachments/assets/3e53a8f2-f510-4e20-b4f5-d89c3199d4fc)
 
-### Descrição da Tela Tutorial/Gameplay
-
+### Descrição da Tela Tutorial
 Na tela da Tutorial terá uma explicação sobre como funciona as mecânicas do Breakout, para ajudar aqueles que querem saber mais como se joga antes de se divertir.
 
-![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/a1a0fe07-7dba-4690-95e3-c2ac0e374163)
 
-### Detalhes da tela Tutorial
 
-Título da Página: "Tutorial", exibido na AppBar com estilo definido.
+## Tela Sobre o Jogo
 
-Imagem: Carregada de uma URL específica e exibida no centro da página.
-
-Texto: Contém informações de como funciona as mecânicas do jogo "Breakout".
-
-### Widgets do código
-
-StatelessWidget: Base para a classe Sobre_Page, indicando que a página não mantém estado interno.
-
-Scaffold: Fornece a estrutura básica para a página, incluindo a AppBar e o body.
-
-AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
-
-Body: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
-
-Image: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
-
-Column: Organiza os widgets verticalmente.
-
-Padding: Adiciona espaçamento.
-
-Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
-
-## Tela sobre a historia do jogo
-
-![Essa é a tela sobre a historia do jogo](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/historia.png)
-![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/88be44a5-a435-402a-adae-e2420095d1ed)
+![image](https://github.com/user-attachments/assets/ad80035c-5ebf-4a73-88e5-ef09cdec11b7)
 
 ## Descrição da Tela "Sobre o Jogo" 
 
