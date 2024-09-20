@@ -26,16 +26,16 @@ Botões: Dois botões são exibidos, "Tutorial" e "Sobre o Jogo", cada um dentro
 Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
 
 
-# Código da Tela "Tutorial"
+# Código da Tela "Tutorial", "Sobre o Jogo" e "Sinopse do Jogo"
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/a1a0fe07-7dba-4690-95e3-c2ac0e374163)
 
-## Detalhes da Tela "Tutorial"
+## Detalhes da Tela "Tutorial", "Sobre o Jogo" e "Sinopse do Jogo"
 
-Título da Página: "Tutorial", exibido na AppBar com estilo definido.
+Título da Página: "Tutorial", "Sobre o Jogo", "Sinopse do Jogo". Exibido na AppBar com estilo definido.
 
 Imagem: Carregada de uma URL específica e exibida no centro da página.
 
-Texto: Contém informações de como funciona as mecânicas do jogo "Breakout".
+Texto: Contém informações de como funciona as mecânicas, sobre a história e a sinopse do jogo "Breakout"
 
 ### Widgets usados
 
