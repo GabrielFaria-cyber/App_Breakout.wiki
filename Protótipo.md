@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/51f069bf-694a-4227-82cb-51c185c13382
-
 # Imagens do Protótipo do aplicativo
 
 ## Tela de Navegação do aplicativo
@@ -40,8 +36,5 @@ Dizendo um pouco da história do Breakout com informações de como foi sua cria
 
 Aqui temos uma sinopse explicando um pouco do jogo e fazendo um tipo de anuncio para chamar o público 
 
-
-## Vídeo de funcionamento do app
-
-
-
+# Vídeo de funcionamento do APP
+https://github.com/user-attachments/assets/51f069bf-694a-4227-82cb-51c185c13382
