@@ -2,22 +2,20 @@
 
 ## Tela de Navegação do aplicativo
 
+![image](https://github.com/user-attachments/assets/b17cdd9e-272f-4708-8296-bf724f9459b4)
 
-
-
-
-## Descrição da Tela Inicial
+### Descrição da Tela Navegação
 
 Essa vai ser a tela inicial do aplicativo onde terá dois botões que vão servir como um guia para novas telas. Uma imagem feita por nós foi adicionada para "simular" o jogo e logo abaixo dela colocamos dois botões para a navegação dentro do app.
 
-## Tela Tutorial/Gameplay
-![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
+
+
+## Tela Tutorial
 ![image](https://github.com/user-attachments/assets/3e53a8f2-f510-4e20-b4f5-d89c3199d4fc)
 
+### Descrição da Tela Tutorial/Gameplay
 
-## Descrição da Tela Tutorial/Gameplay
-
-Na tela da Gameplay/Tutorial terá uma explicação sobre como funciona as mecanicas do Breakout, para ajudar aqueles que querem saber mais como se joga antes de se divertir. Essa tela foi produzida com uma imagem (a bolinha com os tijolos) feita por nós no paint e adicionamos um texto explicativo. 
+Na tela da Tutorial terá uma explicação sobre como funciona as mecânicas do Breakout, para ajudar aqueles que querem saber mais como se joga antes de se divertir.
 
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/a1a0fe07-7dba-4690-95e3-c2ac0e374163)
 
