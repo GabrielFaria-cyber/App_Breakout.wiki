@@ -24,3 +24,33 @@ Image: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta i
 Botões: Dois botões são exibidos, "Tutorial" e "Sobre o Jogo", cada um dentro de um ElevatedButton e OutlinedButton, respectivamente. Ambos os botões têm estilo personalizado, incluindo cor, tamanho, peso da fonte e ação de navegação quando pressionados. Quando um botão é pressionado, uma nova página é aberta usando Navigator.push() com base na página correspondente importada no início do código.
 
 Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
+
+
+# Código da Tela "Tutorial"
+![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/a1a0fe07-7dba-4690-95e3-c2ac0e374163)
+
+## Detalhes da Tela "Tutorial"
+
+Título da Página: "Tutorial", exibido na AppBar com estilo definido.
+
+Imagem: Carregada de uma URL específica e exibida no centro da página.
+
+Texto: Contém informações de como funciona as mecânicas do jogo "Breakout".
+
+### Widgets usados
+
+StatelessWidget: Base para a classe Sobre_Page, indicando que a página não mantém estado interno.
+
+Scaffold: Fornece a estrutura básica para a página, incluindo a AppBar e o body.
+
+AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
+
+Body: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
+
+Image: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
+
+Column: Organiza os widgets verticalmente.
+
+Padding: Adiciona espaçamento.
+
+Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
