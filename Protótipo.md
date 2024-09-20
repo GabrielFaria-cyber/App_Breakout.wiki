@@ -24,35 +24,8 @@ Na tela da Tutorial terá uma explicação sobre como funciona as mecânicas do 
 
 ## Descrição da Tela "Sobre o Jogo" 
 
-Essa tela possui as mesmas propriedades da anterior mudando o conteúdo do "Tutorial" para a história sobre o jogo. Dizendo um pouco de como foi sua criação, seus desenvolvedores, ano de publicação e também o jogo que serviu de inspiração.
+Dizendo um pouco da história do Breakout com informações de como foi sua criação, seus desenvolvedores, ano de publicação e também o jogo que foi usado  de inspiração.
 
-![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/af8572b0-78cb-457d-ae77-f6696a067e2f)
-
-### Detalhes da tela Sobre o jogo 
-
-Título da Página: "Sobre o jogo", exibido na AppBar com estilo definido.
-
-Imagem: Carregada de uma URL específica e exibida no centro da página.
-
-Texto: Contém informações históricas sobre o jogo "Breakout".
-
-### Widgets do código
-
-StatelessWidget: Base para a classe Sobre_Page, indicando que a página não mantém estado interno.
-
-Scaffold: Fornece a estrutura básica para a página, incluindo a AppBar e o body.
-
-AppBar: A barra superior que contém o título do aplicativo "Breakout". O título tem um estilo personalizado com texto branco em negrito.
-
-Body: O corpo da tela é centralizado verticalmente e contém uma coluna de elementos, incluindo uma imagem, dois botões e um espaçamento adicional.
-
-Image: Uma imagem é exibida usando o widget Image.network() com uma URL. Esta imagem é carregada da internet.
-
-Column: Organiza os widgets verticalmente.
-
-Padding: Adiciona espaçamento.
-
-Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
 
 
 ## Vídeo de funcionamento do app
