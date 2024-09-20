@@ -1,7 +1,4 @@
 ## Imagens do Protótipo do aplicativo
- https://www.terra.com.br/gameon/breakout-conheca-o-jogo-criado-por-steve-jobs-e-wozniak,6c5338caa7bb1ed986df461011489d56ie1s8obp.html
-
-https://www.terra.com.br/gameon/breakout-conheca-o-jogo-criado-por-steve-jobs-e-wozniak,6c5338caa7bb1ed986df461011489d56ie1s8obp.html
 
 ## Tela inicial do aplicativo
 
@@ -39,7 +36,8 @@ Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical ent
 
 ## Tela Tutorial/Gameplay
 ![Essa é a tela sobre a gameplay de breakout](https://github.com/Gabriele-sousa/prototipos.elementos/blob/main/gameplay.png)
-![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/1226db23-be7b-41f1-bf87-334f218a9ffb)
+![image](https://github.com/user-attachments/assets/3e53a8f2-f510-4e20-b4f5-d89c3199d4fc)
+
 
 ## Descrição da Tela Tutorial/Gameplay
 
