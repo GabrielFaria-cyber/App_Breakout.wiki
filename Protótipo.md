@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/51f069bf-694a-4227-82cb-51c185c13382
+
 # Imagens do Protótipo do aplicativo
 
 ## Tela de Navegação do aplicativo
@@ -39,6 +43,5 @@ Aqui temos uma sinopse explicando um pouco do jogo e fazendo um tipo de anuncio 
 
 ## Vídeo de funcionamento do app
 
-Uploading WhatsApp Video 2024-09-19 at 21.54.40.mp4…
 
 
