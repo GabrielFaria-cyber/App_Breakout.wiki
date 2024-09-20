@@ -29,6 +29,8 @@ Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical ent
 # Código da Tela "Tutorial", "Sobre o Jogo" e "Sinopse do Jogo"
 ![image](https://github.com/GabrielFaria-cyber/prototipos.elementos/assets/127872183/a1a0fe07-7dba-4690-95e3-c2ac0e374163)
 
+### Essas telas possem as mesmas propriedades apenas mudando o seu conteúdo 
+
 ## Detalhes da Tela "Tutorial", "Sobre o Jogo" e "Sinopse do Jogo"
 
 Título da Página: "Tutorial", "Sobre o Jogo", "Sinopse do Jogo". Exibido na AppBar com estilo definido.
