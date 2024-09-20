@@ -56,3 +56,48 @@ Column: Organiza os widgets verticalmente.
 Padding: Adiciona espaçamento.
 
 Espaçamento: Um widget SizedBox é usado para adicionar um espaço vertical entre os elementos.
+
+# Widgets 
+
+Esse são alguns dos widgets que foram usados para a criação do projeto.
+
+## App bar
+
+Esse widget é usado como uma aba de consulta para transitar pelo app e nele é possível adicionar outras widget o deixando mais dinâmico.
+
+No nosso protótipo vamos usar a app bar para colocar o título.
+
+```ruby
+
+Exemplo
+
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const [Text](https://api.flutter.dev/flutter/widgets/Text-class.html)('AppBar Demo'),
+
+```
+  
+
+## Text
+O widget Text permite digitar qualquer caractere para fazer seu app. O texto pode quebrar em várias linhas ou ser exibida na mesma linha, dependendo das restrições de layout.
+
+Exemplo 
+```ruby
+Container(
+	width: 100,
+	decoration: BoxDecoration(border: Border,all()),
+	child: Text(overflow: TextOverflow.ellipsis, ‘Hello $_name, how are you?’))
+```
+## Image
+
+Esse é o widget para colocar uma imagem.
+ Ela suporta os seguintes formatos: JPG, PNG, GIF, GIF animado, WebP, WebP animado, BMP e WBMP.
+Exemplo: 
+```ruby
+const Image(
+  image: NetworkImage('https://flutter.github.io/assets-for-api-docs/assets/widgets/owl.jpg'),
+)
+```
+
+![ft breakout guia](https://github.com/Gabriele-sousa/prototipos.elementos/assets/127872183/32b0ff98-6f7a-4a41-a8f2-83d5c4d002c7)
