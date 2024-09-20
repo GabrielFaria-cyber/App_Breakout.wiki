@@ -6,7 +6,7 @@
 
 ### Descrição da Tela Navegação
 
-Essa vai ser a tela inicial do aplicativo onde terá dois botões que vão servir como um guia para novas telas. Uma imagem feita por nós foi adicionada para "simular" o jogo e logo abaixo dela colocamos dois botões para a navegação dentro do app.
+Essa vai ser a tela de navegação do aplicativo, temos três botões que direcionam o usuário para telas diferentes (Tutorial, Sinopse Jogo e Sobre o Jogo). Uma imagem feita por nós foi adicionada para "simular" o jogo e logo abaixo dela colocamos três botões para a navegação dentro do app.
 
 
 
